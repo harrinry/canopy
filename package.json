@@ -84,7 +84,7 @@
     "codelyzer": "^6.0.2",
     "color-convert": "^2.0.1",
     "commitizen": "^4.2.4",
-    "copy-webpack-plugin": "^6.4.1",
+    "copy-webpack-plugin": "^7.0.0",
     "css-vars-ponyfill": "^2.4.7",
     "cz-conventional-changelog": "^3.3.0",
     "file-loader": "^6.2.0",
